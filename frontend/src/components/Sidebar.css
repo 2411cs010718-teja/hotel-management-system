@@ -1,0 +1,110 @@
+.sidebar {
+  width: var(--sidebar-width);
+  height: 100vh;
+  background-color: var(--bg-card);
+  border-right: 1px solid var(--border-color);
+  position: fixed;
+  top: 0;
+  left: 0;
+  display: flex;
+  flex-direction: column;
+  z-index: 100;
+  transition: background-color var(--transition-normal);
+}
+
+.sidebar-brand {
+  padding: 30px 24px;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.sidebar-brand h3 {
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 4px;
+}
+
+.sidebar-role {
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  color: var(--text-light);
+  letter-spacing: 1px;
+}
+
+.sidebar-menu {
+  list-style: none;
+  padding: 24px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  flex-grow: 1;
+  overflow-y: auto;
+}
+
+.sidebar-menu li a, .btn-sidebar-logout {
+  display: flex;
+  align-items: center;
+  padding: 12px 16px;
+  color: var(--text-secondary);
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  transition: all var(--transition-fast);
+  cursor: pointer;
+  width: 100%;
+}
+
+.sidebar-menu li a:hover, .btn-sidebar-logout:hover {
+  background-color: var(--bg-secondary);
+  color: var(--accent-gold);
+}
+
+.sidebar-menu li a.active {
+  background-color: var(--accent-gold);
+  color: white;
+}
+
+.sidebar-menu li a.active .sidebar-icon {
+  color: white;
+}
+
+.sidebar-icon {
+  margin-right: 12px;
+  font-size: 16px;
+  color: var(--text-light);
+  transition: color var(--transition-fast);
+}
+
+.sidebar-menu li a:hover .sidebar-icon, .btn-sidebar-logout:hover .sidebar-icon {
+  color: var(--accent-gold);
+}
+
+.sidebar-divider {
+  height: 1px;
+  background-color: var(--border-color);
+  margin: 15px 0;
+}
+
+.btn-sidebar-logout {
+  background: none;
+  border: none;
+  text-align: left;
+  font-family: inherit;
+}
+
+.btn-sidebar-logout:hover {
+  color: var(--danger);
+}
+
+.btn-sidebar-logout:hover .sidebar-icon {
+  color: var(--danger);
+}
+
+.nav-home-link {
+  color: var(--text-light) !important;
+}
+
+.nav-home-link:hover {
+  color: var(--text-primary) !important;
+}

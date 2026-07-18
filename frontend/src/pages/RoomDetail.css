@@ -1,0 +1,338 @@
+.room-detail-hero {
+  height: 450px;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  padding-bottom: 40px;
+}
+
+.room-detail-hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to bottom, rgba(0,0,0,0.2), rgba(0,0,0,0.75));
+}
+
+.room-detail-hero-content {
+  position: relative;
+  z-index: 2;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.room-detail-hero-content h1 {
+  font-size: 42px;
+}
+
+.detail-rating {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background-color: rgba(255,255,255,0.15);
+  backdrop-filter: blur(4px);
+  padding: 6px 16px;
+  border-radius: 30px;
+  font-size: 15px;
+  color: var(--accent-gold);
+}
+
+.rating-count {
+  color: rgba(255,255,255,0.7);
+  font-size: 13px;
+  margin-left: 4px;
+}
+
+.status-badge {
+  display: inline-block;
+  padding: 4px 14px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  width: fit-content;
+}
+
+.status-available { background-color: rgba(46,125,50,0.2); color: #4caf50; }
+.status-booked { background-color: rgba(198,40,40,0.2); color: #f44336; }
+.status-maintenance { background-color: rgba(239,108,0,0.2); color: #ff9800; }
+
+.room-detail-layout {
+  display: grid;
+  grid-template-columns: 1fr 380px;
+  gap: 50px;
+  padding-top: 50px;
+  padding-bottom: 80px;
+  align-items: start;
+}
+
+.detail-section {
+  margin-bottom: 40px;
+  padding-bottom: 40px;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.detail-section:last-child {
+  border-bottom: none;
+}
+
+.detail-section h2 {
+  font-size: 24px;
+  margin-bottom: 20px;
+  color: var(--text-primary);
+}
+
+.detail-section p {
+  color: var(--text-secondary);
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+.specs-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.spec-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background-color: var(--bg-secondary);
+  padding: 16px;
+  border-radius: 8px;
+  border: 1px solid var(--border-color);
+}
+
+.spec-icon {
+  color: var(--accent-gold);
+  font-size: 20px;
+}
+
+.spec-item strong {
+  display: block;
+  font-size: 12px;
+  color: var(--text-light);
+  margin-bottom: 4px;
+}
+
+.spec-item p {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.amenities-list {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+
+.amenity-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 16px;
+  background-color: var(--bg-secondary);
+  border-radius: 6px;
+  border: 1px solid var(--border-color);
+  font-size: 14px;
+  color: var(--text-secondary);
+}
+
+.amenity-list-icon {
+  color: var(--accent-gold);
+  font-size: 16px;
+}
+
+/* Reviews */
+.reviews-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.review-item {
+  background-color: var(--bg-secondary);
+  padding: 20px;
+  border-radius: 8px;
+  border: 1px solid var(--border-color);
+}
+
+.review-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.review-header strong {
+  font-size: 15px;
+  color: var(--text-primary);
+}
+
+.review-stars {
+  display: flex;
+  gap: 3px;
+}
+
+.star-filled {
+  color: var(--accent-gold);
+  font-size: 13px;
+}
+
+.review-comment {
+  color: var(--text-secondary);
+  font-size: 14px;
+  line-height: 1.6;
+  margin-bottom: 10px;
+}
+
+.review-date {
+  font-size: 12px;
+  color: var(--text-light);
+}
+
+/* Booking Card */
+.room-detail-booking {
+  position: sticky;
+  top: 100px;
+}
+
+.booking-card {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: var(--shadow-md);
+}
+
+.booking-card-header {
+  padding: 24px;
+  background-color: var(--bg-secondary);
+  border-bottom: 1px solid var(--border-color);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.booking-price-display {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+}
+
+.original-price-sm {
+  text-decoration: line-through;
+  font-size: 16px;
+  color: var(--text-light);
+}
+
+.current-price {
+  font-size: 32px;
+  font-weight: 700;
+  color: var(--accent-gold);
+  font-family: 'Montserrat', sans-serif;
+}
+
+.per-night-text {
+  font-size: 14px;
+  color: var(--text-secondary);
+}
+
+.discount-pill {
+  background-color: var(--danger);
+  color: white;
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.booking-form {
+  padding: 24px;
+}
+
+.form-row-two {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.price-breakdown {
+  background-color: var(--bg-secondary);
+  border-radius: 6px;
+  padding: 16px;
+  margin-bottom: 20px;
+  border: 1px solid var(--border-color);
+}
+
+.breakdown-row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+  color: var(--text-secondary);
+  margin-bottom: 8px;
+}
+
+.breakdown-total {
+  display: flex;
+  justify-content: space-between;
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--text-primary);
+  padding-top: 12px;
+  border-top: 1px solid var(--border-color);
+}
+
+.btn-book-now {
+  width: 100%;
+  padding: 16px;
+  font-size: 16px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.alert {
+  padding: 12px 16px;
+  border-radius: 4px;
+  font-size: 14px;
+  margin-bottom: 16px;
+}
+
+.alert-danger {
+  background-color: rgba(198,40,40,0.1);
+  color: var(--danger);
+  border: 1px solid rgba(198,40,40,0.2);
+}
+
+.alert-success {
+  background-color: rgba(46,125,50,0.1);
+  color: var(--success);
+  border: 1px solid rgba(46,125,50,0.2);
+}
+
+.detail-loading {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 50vh;
+  gap: 20px;
+  color: var(--text-secondary);
+}
+
+@media screen and (max-width: 960px) {
+  .room-detail-layout {
+    grid-template-columns: 1fr;
+  }
+  .room-detail-booking {
+    position: static;
+  }
+  .specs-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
